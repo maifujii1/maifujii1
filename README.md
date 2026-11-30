@@ -67,7 +67,7 @@ Tracks components, detects low-stock items, generates procurement recommendation
 <a href="https://maifujii1.github.io">
 <img src="https://img.shields.io/badge/Website-maifujii1.github.io-1f5eff?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/in/mai-fujii-aa112a349/">
+<a href="https://www.linkedin.com/in/mai-fujii/">
 <img src="https://img.shields.io/badge/LinkedIn-Mai_Fujii-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 </p>
