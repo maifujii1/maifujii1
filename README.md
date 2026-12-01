@@ -39,17 +39,6 @@ Electrical & Computer Engineering @ UofT · Technology × Business
 
 ## ✨ Featured Projects
 
-### 🧩 Structura
-**Browser-native information restructuring & visualization tool**
-
-Transforms structured-but-messy text into formats including process flows, decision trees, timelines, study notes, business briefs, and recipe flows.
-
-`JavaScript` · `HTML` · `CSS` · `GitHub Pages`
-
-[🌐 Live Demo](https://maifujii1.github.io/structura/) · [💻 Source Code](https://github.com/maifujii1/structura)
-
----
-
 ### 📦 Engineering Inventory & Procurement Manager
 **Python inventory-management tool for engineering design teams**
 
