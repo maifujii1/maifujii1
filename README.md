@@ -33,7 +33,7 @@ A bedside communication tablet for non-verbal patients, built by a team of 4 at 
 
 `Python` · `FastAPI` · `React`
 
-[Visit site →](https://sayitforme.health)
+[Visit site →](https://sayitforme.health) · [View code →](https://github.com/nidhi-subrah/MediCue)
 
 </td>
 </tr>
