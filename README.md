@@ -33,6 +33,8 @@ A bedside communication tablet for non-verbal patients, built by a team of 4 at 
 
 `Python` · `FastAPI` · `React`
 
+[Visit site →](https://sayitforme.health)
+
 </td>
 </tr>
 <tr>
